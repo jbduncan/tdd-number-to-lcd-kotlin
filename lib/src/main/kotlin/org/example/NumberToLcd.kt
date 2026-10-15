@@ -16,7 +16,7 @@ private val LCD_0 = """
     |_|
 """.trimIndent()
 private val LCD_1 = """
-        
+
     |
     |
 """.trimIndent()
