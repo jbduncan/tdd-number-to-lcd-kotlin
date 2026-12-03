@@ -32,6 +32,13 @@ class NumberToLcdTests {
         arguments(0, LCD_0),
         arguments(1, LCD_1),
         arguments(2, LCD_2),
+        arguments(3, LCD_3),
+        arguments(4, LCD_4),
+        arguments(5, LCD_5),
+        arguments(6, LCD_6),
+        arguments(7, LCD_7),
+        arguments(8, LCD_8),
+        arguments(9, LCD_9),
     )
 }
 
@@ -49,4 +56,39 @@ private val LCD_2 = """
      _
      _|
     |_
+""".trimIndent()
+private val LCD_3 = """
+     _
+     _|
+     _|
+""".trimIndent()
+private val LCD_4 = """
+
+    |_|
+      |
+""".trimIndent()
+private val LCD_5 = """
+     _
+    |_
+     _|
+""".trimIndent()
+private val LCD_6 = """
+     _
+    |_
+    |_|
+""".trimIndent()
+private val LCD_7 = """
+     _
+      |
+      |
+""".trimIndent()
+private val LCD_8 = """
+     _
+    |_|
+    |_|
+""".trimIndent()
+private val LCD_9 = """
+     _
+    |_|
+     _|
 """.trimIndent()
