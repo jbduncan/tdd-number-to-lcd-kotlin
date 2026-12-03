@@ -1,6 +1,7 @@
 package org.example
 
 import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.TestInstance
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.Arguments
@@ -12,9 +13,9 @@ import org.junit.jupiter.params.provider.FieldSource
 - DONE: 1
 - DONE: 2
 - DONE: @ParameterizedTest
-- 3
-- ...
-- 9
+- DONE: 3
+- DONE: ...
+- DONE: 9
 - Two digits
 - Three digits
 - Negative numbers (come up with our own negative symbol syntax)
@@ -39,6 +40,7 @@ class NumberToLcdTests {
         arguments(7, LCD_7),
         arguments(8, LCD_8),
         arguments(9, LCD_9),
+        arguments(10, LCD_10),
     )
 }
 
@@ -91,4 +93,9 @@ private val LCD_9 = """
      _
     |_|
      _|
+""".trimIndent()
+private val LCD_10 = """
+     _
+   || |
+   ||_|
 """.trimIndent()
